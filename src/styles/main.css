@@ -2,9 +2,6 @@
 @import './components/accordion.css';
 @import './components/pricing.css';
 @import './components/sidebar.css';
-@import './layouts/desktop.css';
-@import './layouts/tablet.css';
-@import './layouts/mobile.css';
 
 /* Базовые стили */
 *,
@@ -35,14 +32,6 @@ body {
     max-width: var(--container-max-width);
     margin: 0 auto;
     padding: 0 var(--container-padding);
-}
-
-/* Заголовки секций */
-.section-title {
-    font-size: 2.5rem;
-    font-weight: var(--font-weight-bold);
-    margin-bottom: 2rem;
-    color: var(--color-white);
 }
 
 /* Доступность - фокус */
@@ -86,79 +75,10 @@ img {
     border: 0;
 }
 
+/* Основной контейнер seasons */
 .seasons-metadata-row {
+    padding: 2rem 0 4rem;
     display: flex;
-    gap: 30px; /* desktop gap, подберите по макету */
-    justify-content: center;
+    gap: 2rem;
     align-items: flex-start;
-    max-width: 1440px;
-    width: 100%;
-    margin: 0 auto;
-    box-sizing: border-box;
-    overflow-x: hidden;
 }
-
-/* Desktop (≥1280px) */
-@media (min-width: 1280px) {
-    .seasons-accordion {
-        width: 1062px;
-        min-width: 0;
-        padding: 40px;
-        border-radius: 12px;
-        box-sizing: border-box;
-        background: #141414;
-    }
-    .metadata-sidebar {
-        width: 519px;
-        min-width: 0;
-        padding: 50px;
-        border-radius: 12px;
-        box-sizing: border-box;
-        background: #1A1A1A;
-        border: 1px solid #262626;
-    }
-}
-
-/* Laptop (768px–1279px) */
-@media (min-width: 768px) and (max-width: 1279px) {
-    .seasons-accordion {
-        width: 850px;
-        padding: 30px;
-        border-radius: 12px;
-    }
-    .metadata-sidebar {
-        width: 416px;
-        padding: 40px;
-        border-radius: 10px;
-    }
-    .seasons-metadata-row {
-        gap: 24px;
-        max-width: 1266px;
-    }
-}
-
-/* Mobile (≤767px) - stacked layout */
-@media (max-width: 767px) {
-    .seasons-metadata-row {
-        flex-direction: column;
-        gap: 20px;
-        max-width: 100%;
-        width: 100%;
-        padding: 0 8px;
-    }
-    .seasons-accordion {
-        width: 100%;
-        max-width: 358px;
-        padding: 24px;
-        border-radius: 10px;
-        margin: 0 auto;
-    }
-    .metadata-sidebar {
-        width: 100%;
-        max-width: 358px;
-        padding: 24px;
-        border-radius: 10px;
-        margin: 0 auto;
-    }
-}
-

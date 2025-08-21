@@ -99,10 +99,13 @@ export class AccordionComponent {
                     <div class="season-info">
                         <span class="season-title">${season.title}</span>
                         <span class="season-episodes">${season.episodeCount} Episodes</span>
-                    </div>
-                    <svg class="accordion-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
-                        <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
+                    </div>accordion-icon
+                    <svg class="accordion-icon" width="52" height="52" viewBox="0 0 52 52" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="51" height="51" rx="25.5" fill="#141414"/>
+<rect x="0.5" y="0.5" width="51" height="51" rx="25.5" stroke="#262626"/>
+<path d="M26 33.5L26 18.5M26 18.5L19.25 25.25M26 18.5L32.75 25.25" stroke="#999999" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
                 </button>
                 <div 
                     class="accordion-content" 

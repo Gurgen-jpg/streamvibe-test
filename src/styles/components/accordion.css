@@ -1,19 +1,11 @@
-/* Основной контейнер seasons */
-.seasons-metadata-row {
-    padding: 2rem 0 4rem;
-    background-color: var(--color-dark-10);
-    display: flex;
-    gap: 2rem;
-    align-items: flex-start;
-}
-
 /* Desktop стили (≥1280px) */
 .seasons-accordion {
-    flex: 1;
+    flex: 3;
+    width: 70%;
     background-color: var(--color-dark-10);
     border-radius: 12px;
     padding: 40px;
-    width: 1062px;
+    /*width: 1062px;*/
     max-width: 100%;
     min-height: 1528px;
     box-sizing: border-box;
@@ -130,16 +122,6 @@
 .episodes-list {
     padding: 0 40px 40px;
 }
-
-/* Эпизод */
-/*.episode-item {*/
-/*    display: flex;*/
-/*    align-items: flex-start;*/
-/*    gap: 20px;*/
-/*    padding: 40px 0;*/
-/*    border-bottom: 1px solid var(--color-dark-20);*/
-/*    box-sizing: border-box;*/
-/*}*/
 
 .episode-item:last-child {
     border-bottom: none;
@@ -299,7 +281,7 @@
 /* Laptop стили (768px - 1279px) */
 @media (min-width: 768px) and (max-width: 1279px) {
     .seasons-accordion {
-        width: 850px;
+        /*width: 850px;*/
         min-height: 1368px;
         padding: 30px;
     }

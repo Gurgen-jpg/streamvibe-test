@@ -1,0 +1,461 @@
+/* Общие стили */
+.pricing-section {
+    padding: 80px 0;
+    background-color: var(--color-dark-08);
+}
+
+.pricing-section .container {
+    max-width: 1596px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Заголовки */
+.pricing-title {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 1.5;
+    letter-spacing: 0;
+    color: var(--color-white);
+    text-align: center;
+    margin: 0 0 16px 0;
+}
+
+.pricing-subtitle {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.5;
+    letter-spacing: 0;
+    color: var(--color-grey-60);
+    text-align: center;
+    margin: 0 0 50px 0;
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Desktop Table */
+.pricing-table-wrapper {
+    background-color: var(--color-dark-08); /* Фон всей таблицы */
+    border-radius: 12px;
+    padding: 50px;
+    border: 1px solid var(--color-dark-15);
+    overflow-x: auto;
+}
+
+.pricing-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    background-color: var(--color-dark-08); /* Фон таблицы */
+}
+
+/* Заголовок таблицы */
+.table-header-row {
+    background-color: var(--color-dark-06); /* #0F0F0F - фон заголовка */
+}
+
+.feature-header,
+.plan-header {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 18px; /* Desktop размер */
+    line-height: 1.5;
+    letter-spacing: 0;
+    color: var(--color-white);
+    text-align: left;
+    padding: 24px;
+    border-bottom: 1px solid var(--color-dark-15);
+    position: relative;
+    background-color: var(--color-dark-06); /* #0F0F0F */
+}
+
+.plan-header {
+    text-align: center;
+    font-weight: 600;
+    min-width: 200px;
+}
+
+.plan-header--popular {
+    display: flex;
+    flex-direction: row;
+    gap: 4px;
+    background-color: var(--color-dark-06); /* Остается тот же фон */
+}
+
+.popular-badge {
+    background-color: #E50000;
+    color: var(--color-white);
+    font-size: 14px;
+    font-weight: 500;
+    padding: 4px;
+    border-radius: 2px;
+    text-transform: uppercase;
+}
+
+/* Строки таблицы */
+.table-row {
+    border-bottom: 1px solid var(--color-dark-15);
+}
+
+.table-row:last-child {
+    border-bottom: none;
+}
+
+.feature-name {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 18px; /* Desktop размер */
+    line-height: 1.5;
+    letter-spacing: 0;
+    color: var(--color-grey-60);
+    padding: 24px;
+    background-color: var(--color-dark-06); /* #0F0F0F */
+}
+
+.feature-value {
+    font-family: var(--font-family);
+    font-weight: 500; /* Изменено на 500 */
+    font-size: 18px; /* Desktop размер */
+    line-height: 1.5;
+    letter-spacing: 0;
+    color: var(--color-white);
+    padding: 24px;
+    text-align: center;
+    vertical-align: middle;
+    background-color: var(--color-dark-08); /* #141414 */
+}
+
+.feature-value--popular {
+    background-color: var(--color-dark-08); /* Остается фон таблицы */
+}
+
+/* Mobile Cards */
+.pricing-cards {
+    display: none;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.pricing-card {
+    background-color: var(--color-dark-10);
+    border: 1px solid var(--color-dark-15);
+    border-radius: 12px;
+    padding: 24px;
+    position: relative;
+}
+
+.pricing-card--popular {
+    border-color: var(--color-primary);
+    background-color: var(--color-dark-06);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    position: relative;
+}
+
+.card-title {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.5;
+    letter-spacing: 0;
+    color: var(--color-white);
+    margin: 0;
+}
+
+.card-feature {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--color-dark-15);
+    gap: 16px;
+}
+
+.card-feature:last-child {
+    border-bottom: none;
+}
+
+.card-feature-name {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0;
+    color: var(--color-grey-60);
+    flex-shrink: 0;
+    min-width: 120px;
+}
+
+.card-feature-value {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0;
+    color: var(--color-white);
+    text-align: right;
+}
+
+/* Laptop стили (768px - 1279px) */
+@media (min-width: 768px) and (max-width: 1279px) {
+    .pricing-title {
+        font-size: 38px;
+    }
+
+    .pricing-subtitle {
+        font-size: 16px;
+        margin-bottom: 40px;
+    }
+
+    .pricing-table-wrapper {
+        padding: 40px;
+    }
+
+    .feature-header,
+    .plan-header {
+        font-size: 18px; /* Laptop размер заголовков */
+    }
+
+    .plan-header {
+        font-weight: 600;
+        min-width: 180px;
+    }
+
+    .feature-name,
+    .feature-value {
+        padding: 20px;
+        font-size: 16px; /* Laptop размер ячеек */
+        font-weight: 500; /* Medium weight для laptop */
+    }
+
+    .feature-name {
+        color: var(--color-grey-60);
+    }
+
+    .feature-value {
+        color: var(--color-grey-60);
+    }
+}
+
+/* Mobile стили (≤767px) */
+@media (max-width: 767px) {
+    .pricing-section {
+        padding: 50px 0;
+    }
+
+    .pricing-title {
+        font-size: 28px;
+        margin-bottom: 12px;
+    }
+
+    .pricing-subtitle {
+        font-size: 16px;
+        margin-bottom: 32px;
+    }
+
+    .pricing-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    /* Переключатель планов */
+    .mobile-plan-selector {
+        background-color: var(--color-dark-10);
+        border: 1px solid var(--color-dark-15);
+        border-radius: 12px;
+        padding: 8px;
+        display: flex;
+        margin-bottom: 24px;
+        position: relative;
+    }
+
+    .mobile-plan-button {
+        flex: 1;
+        background: transparent;
+        border: none;
+        color: var(--color-grey-60);
+        font-family: var(--font-family);
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 1.5;
+        padding: 12px 16px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: all var(--transition-fast);
+        position: relative;
+        z-index: 2;
+    }
+
+    .mobile-plan-button--active {
+        color: var(--color-white);
+        background-color: var(--color-dark-06);
+    }
+
+    .mobile-plan-button--popular::after {
+        content: 'Popular';
+        position: absolute;
+        top: -8px;
+        right: 8px;
+        background-color: #E50000;
+        color: var(--color-white);
+        font-size: 10px;
+        font-weight: 600;
+        padding: 2px 6px;
+        border-radius: 4px;
+        text-transform: uppercase;
+    }
+
+    /* Карточка тарифа */
+    .mobile-pricing-card {
+        background-color: var(--color-dark-10);
+        border: 1px solid var(--color-dark-15);
+        border-radius: 12px;
+        padding: 24px;
+        display: none;
+    }
+
+    .mobile-pricing-card--active {
+        display: block;
+    }
+
+    .mobile-pricing-card--popular {
+        border-color: var(--color-primary);
+    }
+
+    /* Основная информация о тарифе */
+    .mobile-card-main {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 24px;
+        gap: 16px;
+    }
+
+    .mobile-card-price {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mobile-price-label {
+        font-family: var(--font-family);
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 1.5;
+        color: var(--color-grey-60);
+        margin-bottom: 4px;
+    }
+
+    .mobile-price-value {
+        font-family: var(--font-family);
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 1.5;
+        color: var(--color-white);
+    }
+
+    .mobile-card-trial {
+        display: flex;
+        flex-direction: column;
+        text-align: right;
+    }
+
+    .mobile-trial-label {
+        font-family: var(--font-family);
+        font-weight: 500;
+        font-size: 14px;
+        line-height: 1.5;
+        color: var(--color-grey-60);
+        margin-bottom: 4px;
+    }
+
+    .mobile-trial-value {
+        font-family: var(--font-family);
+        font-weight: 600;
+        font-size: 20px;
+        line-height: 1.5;
+        color: var(--color-white);
+    }
+
+    /* Список фич */
+    .mobile-features-list {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .mobile-feature-item {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .mobile-feature-name {
+        font-family: var(--font-family);
+        font-weight: 500;
+        font-size: 16px;
+        line-height: 1.5;
+        color: var(--color-grey-60);
+    }
+
+    .mobile-feature-value {
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 1.5;
+        color: var(--color-white);
+    }
+
+    /* Скрываем старые карточки на мобильном */
+    .pricing-cards {
+        display: none;
+    }
+}
+
+/* Очень маленькие экраны */
+@media (max-width: 400px) {
+    .pricing-section .container {
+        padding: 0 16px;
+    }
+
+    .mobile-pricing-card {
+        padding: 20px;
+    }
+
+    .mobile-card-main {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .mobile-card-trial {
+        text-align: left;
+    }
+
+    .mobile-plan-button {
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+
+
+    .mobile-plan-selector,
+    .mobile-pricing-cards {
+        display: block;
+        width: 100%;
+    }
+
+    .mobile-pricing-cards {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+}
